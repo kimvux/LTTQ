@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36717.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bai7", "Bai7.csproj", "{5855BFCD-5F31-4093-A9F3-7604E805C0B2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5855BFCD-5F31-4093-A9F3-7604E805C0B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5855BFCD-5F31-4093-A9F3-7604E805C0B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5855BFCD-5F31-4093-A9F3-7604E805C0B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5855BFCD-5F31-4093-A9F3-7604E805C0B2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7F26A6E0-09AF-4DAE-91F1-3CB680F44929}
+	EndGlobalSection
+EndGlobal

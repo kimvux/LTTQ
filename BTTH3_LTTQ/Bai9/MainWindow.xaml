@@ -1,0 +1,75 @@
+﻿<Window x:Class="Bai9.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Bai9"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="580" Width="800"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen">
+    <StackPanel Orientation="Vertical">
+        <Label Content="Thông tin sinh viên" Margin="30,10"/>
+        <StackPanel Orientation="Horizontal" Margin="200,3,0,0">
+            <Label Content="Mã sinh viên"/>
+            <TextBox x:Name="masv" Width="100" Margin="100,0"/>
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal" Margin="200,3,0,0">
+            <Label Content="Họ Tên"/>
+            <TextBox x:Name="hoten" Width="210" Margin="129.8,0"/>
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal" Margin="200,3,0,0">
+            <Label Content="Chuyên Ngành"/>
+            <ComboBox x:Name="chuyennganh" Width="210" Margin="88,0"/>
+        </StackPanel>
+
+        <StackPanel Orientation="Horizontal" Margin="200,3">
+            <Label Content="Giới tính"/>
+            <RadioButton x:Name="nam" Content="Nam" VerticalAlignment="Center" Margin="121,0,0,0" Checked="RadioButton_Checked"/>
+            <RadioButton x:Name="nu" Content="Nữ" VerticalAlignment="Center" Margin="10,0"  Checked="RadioButton_Checked"/>
+        </StackPanel>
+
+        <Label Content="Chọn các môn học tham gia" Margin="200,0"/>
+        <Grid Margin="70,10">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            <ListBox x:Name="choices" Width="200" Height="100" Grid.Column="0" SelectionMode="Multiple" ScrollViewer.CanContentScroll="True">
+                <ListBoxItem Content="Cơ Sở Dữ Liệu"/>
+                <ListBoxItem Content="Lập Trình Trực Quan"/>
+                <ListBoxItem Content="Hệ Điều Hành"/>
+                <ListBoxItem Content="Mạng Máy Tính"/>
+                <ListBoxItem Content="Nhập Môn Lập Trình"/>
+                <ListBoxItem Content="Lập Trình Hướng Đối Tượng"/>
+            </ListBox>
+            <StackPanel Grid.Column="1" Orientation="Vertical">
+                <Button Content="&gt;" Width="50" Height="30" Margin="10" Click="add_Click"/>
+                <Button Content="&lt;" Width="50" Height="30" Margin="10" Click="del_Click"/>
+            </StackPanel>
+            <ListBox x:Name="selected" Width="200" Height="100" Grid.Column="2" SelectionMode="Multiple" ScrollViewer.CanContentScroll="True"/>
+        </Grid>
+
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+            <Button Content="Lưu thông tin" Width="100" Margin="20,5" Click="Save_Click"/>
+            <Button Content="Xóa chọn" Width="100" Margin="20,5" Click="Xoa_Click"/>
+        </StackPanel>
+
+
+        <ListView x:Name="danhsach" Height="160" Margin="20" SelectionChanged="danhsach_SelectionChanged">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn Header="MSSV" Width="100" DisplayMemberBinding="{Binding MSSV}"/>
+                    <GridViewColumn Header="Họ Tên" Width="200" DisplayMemberBinding="{Binding HoTen}"/>
+                    <GridViewColumn Header="Chuyên ngành" Width="200" DisplayMemberBinding="{Binding ChuyenNganh}"/>
+                    <GridViewColumn Header="Giới tính" Width="100" DisplayMemberBinding="{Binding GioiTinh}"/>
+                    <GridViewColumn Header="Số môn" Width="100" DisplayMemberBinding="{Binding SoMon}"/>
+                </GridView>
+            </ListView.View>
+        </ListView>
+        
+    </StackPanel>
+</Window>
